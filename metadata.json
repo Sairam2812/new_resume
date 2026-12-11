@@ -1,0 +1,6 @@
+{
+  "name": "My AI Career Assistant",
+  "description": "A private workspace for your job search, resume management, and transparent job matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
